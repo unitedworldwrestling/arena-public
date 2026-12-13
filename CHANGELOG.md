@@ -1,5 +1,10 @@
 Changelog
 -------------
+1.3.20.253 (13-Dec-2026)
+Fixes:
+ - Flags: a team code without a flag file shows the UWW flag (scoreboard, HTML page, MMA winner block, end-of-match window) instead of an empty or broken image; an empty code no longer keeps the previous bout's flag
+ - Flags: Northern Mariana Islands (MNP) added
+
 1.3.20.250 (28-Nov-2026)
 New:
  - UDP request "status": a receiver (LGTV) can ask at any time where the match stands; the answer goes back to the sender (protocol 2k26.3)
