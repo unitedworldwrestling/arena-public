@@ -1,6 +1,6 @@
 {
-   "version":"1.3.20.253",
-   "url":"https://raw.githubusercontent.com/unitedworldwrestling/arena-public/releases/uwwtiming/UWWtimingSetup_1.3.20.253.msi",
+   "version":"1.3.20.256",
+   "url":"https://raw.githubusercontent.com/unitedworldwrestling/arena-public/releases/uwwtiming/UWWtimingSetup_1.3.20.256.msi",
    "changelog":"https://raw.githubusercontent.com/unitedworldwrestling/arena-public/releases/uwwtiming/CHANGELOG.md",
    "mandatory":{
       "value":false,
@@ -8,7 +8,7 @@
       "mode":0
    },
    "checksum":{
-      "value":"FD10ED2083F9AD0139752269408F270AF181B568",
+      "value":"776139738B987F26E7B00837AC6D15019735E439",
       "hashingAlgorithm":"SHA1"
    }
 }

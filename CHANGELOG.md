@@ -1,5 +1,9 @@
 Changelog
 -------------
+1.3.20.256 (14-Dec-2026)
+Fixes:
+ - Flags: Nauru shown under its new IOC code NRO (was NRU)
+
 1.3.20.253 (13-Dec-2026)
 Fixes:
  - Flags: a team code without a flag file shows the UWW flag (scoreboard, HTML page, MMA winner block, end-of-match window) instead of an empty or broken image; an empty code no longer keeps the previous bout's flag
